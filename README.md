@@ -10,7 +10,7 @@
 
   Técnico em Desenvolvimento de Sistemas pelo SENAI | Engenharia da Computação na UNIVESP
 
-  <br><br>
+  <br>
 
   <a href="https://leandrodosreis.github.io/Portifolio/">
     <img src="https://img.shields.io/badge/PORTF%C3%93LIO-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio">
@@ -75,18 +75,10 @@ Atualmente, busco evoluir minhas habilidades em arquitetura de software, desenvo
 ### Ferramentas
 <div align="left">
   <img width="42" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" alt="Git" title="Git">
-  <img width="42" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GitHub-Dark.svg" alt="GitHub" title="GitHub">
   <img width="42" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VSCode-Dark.svg" alt="VS Code" title="VS Code">
   <img width="42" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" alt="Linux" title="Linux">
 </div>
 
-## Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Ecoleta](https://github.com/leandrodosreis/Ecoleta-TCC) | Plataforma que conecta geradores de resíduos a empresas coletoras. | React, Node.js, MySQL, Kotlin |
-| [Cosumo API Kotlin](https://github.com/leandrodosreis/Cosumo-API-Kotlin) | Aplicação para consulta de endereços utilizando a API ViaCEP. | Kotlin, Retrofit |
-| [FilmesSystem](https://github.com/leandrodosreis/FilmesSystem) | API para gerenciamento de filmes com banco de dados relacional. | Node.js, Express, MySQL |
 
 ## Contribuições
 
