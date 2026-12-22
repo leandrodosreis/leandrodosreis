@@ -12,6 +12,9 @@
 
   <br>
 
+  <a href="https://github.com/user-attachments/files/36734191/Curriculo-LeandroReis.pdf">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Curriculo">
+  </a>
   <a href="https://leandrodosreis.github.io/Portifolio/">
     <img src="https://img.shields.io/badge/PORTF%C3%93LIO-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio">
   </a>
