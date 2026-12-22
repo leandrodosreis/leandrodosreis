@@ -1,47 +1,92 @@
-# Olá, eu sou o Leandro dos Reis 👋
+# Olá, eu sou Leandro dos Reis 👋
 
-Estagiário de suporte técnico na **SEDUC/SP**, técnico em **Desenvolvimento de Sistemas** pelo SENAI e estudante de **Engenharia da Computação** na UNIVESP.
+<div align="center">
 
-Estudo desenvolvimento **full stack** e **mobile**, e busco uma oportunidade para atuar como desenvolvedor.
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=650&lines=Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Explorando+o+desenvolvimento+Mobile;Sempre+aprendendo+algo+novo!" alt="Texto animado" />
 
-<p align="center">
-  <a href="https://leandrodosreis.github.io/Portifolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portf%C3%B3lio"></a>
-  <a href="https://www.linkedin.com/in/leandrodosreisfilho2005"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:leandrodosreisfilho@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://github.com/user-attachments/files/30029420/Curriculo-LeandroReis.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-334155?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Curr%C3%ADculo"></a>
-</p>
+  <br>
 
-## Meu GitHub em números
+  Técnico em Desenvolvimento de Sistemas pelo SENAI | Engenharia da Computação na UNIVESP
 
-<p align="center">
-  <img src="profile/stats.svg" height="170" alt="Estatísticas do GitHub">
-  <img src="profile/top-langs.svg" height="170" alt="Linguagens mais usadas">
-</p>
+  <br><br>
+
+  <a href="https://leandrodosreis.github.io/Portifolio/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio">
+  </a>
+  <a href="https://www.linkedin.com/in/leandrodosreisfilho2005">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:leandrodosreisfilho@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+
+</div>
+
+---
+
+## Sobre mim
+
+Sou estudante de Engenharia da Computação e técnico em Desenvolvimento de Sistemas pelo SENAI.
+
+Tenho interesse em desenvolvimento de software, principalmente nas áreas de desenvolvimento Full Stack e Mobile.
+
+Gosto de transformar ideias em projetos práticos, explorar novas tecnologias e desenvolver soluções que resolvam problemas reais.
+
+## GitHub Statistics
+
+<div align="center">
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=leandrodosreis&show_icons=true&theme=midnight-purple&include_all_commits=true&hide_border=true" alt="Estatísticas do GitHub">
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leandrodosreis&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas">
+
+</div>
 
 ## Tecnologias
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" width="36" alt="HTML5" title="HTML5">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" width="36" alt="CSS3" title="CSS3">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/javascript/javascript-original.svg" width="36" alt="JavaScript" title="JavaScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" width="36" alt="React" title="React">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/nodejs/nodejs-original.svg" width="36" alt="Node.js" title="Node.js">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mysql/mysql-original.svg" width="36" alt="MySQL" title="MySQL">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/kotlin/kotlin-original.svg" width="36" alt="Kotlin" title="Kotlin">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/jetpackcompose/jetpackcompose-original.svg" width="36" alt="Jetpack Compose" title="Jetpack Compose">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" width="36" alt="Python" title="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" width="36" alt="Git" title="Git">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/linux/linux-original.svg" width="36" alt="Linux" title="Linux">
-</p>
+<div align="center">
+
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" alt="HTML" title="HTML">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" alt="CSS" title="CSS">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" alt="React" title="React">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" alt="Node.js" title="Node.js">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" alt="MySQL" title="MySQL">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg" alt="Java" title="Java">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kotlin-Dark.svg" alt="Kotlin" title="Kotlin">
+
+  <br>
+
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" alt="Python" title="Python">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" alt="Git" title="Git">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GitHub-Dark.svg" alt="GitHub" title="GitHub">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VSCode-Dark.svg" alt="VS Code" title="VS Code">
+  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" alt="Linux" title="Linux">
+
+</div>
 
 ## Projetos em destaque
 
-| Projeto | O que faz | Tecnologias |
+| Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Ecoleta](https://github.com/leandrodosreis/Ecoleta-TCC) | TCC que conecta geradores de resíduos a empresas coletoras | React, Vite, Node.js, MySQL, Kotlin |
-| [Consulta de CEP](https://github.com/leandrodosreis/Cosumo-API-Kotlin) | Busca endereços na API ViaCEP | Kotlin, Compose, Retrofit |
-| [Sistema de Streaming](https://github.com/leandrodosreis/FilmesSystem) | API com CRUD de filmes e banco de 11 tabelas | Node.js, Express, MySQL |
+| [Ecoleta](https://github.com/leandrodosreis/Ecoleta-TCC) | Plataforma de conexão entre geradores de resíduos e empresas coletoras. | React, Node.js, MySQL, Kotlin |
+| [Cosumo API Kotlin](https://github.com/leandrodosreis/Cosumo-API-Kotlin) | Aplicação para consulta de endereços através da API ViaCEP. | Kotlin, Retrofit |
+| [FilmesSystem](https://github.com/leandrodosreis/FilmesSystem) | API para gerenciamento de filmes e banco de dados relacional. | Node.js, Express, MySQL |
 
-<p align="center">
-  <img src="profile/snake.svg" width="100%" alt="Cobrinha passando pelo gráfico de contribuições">
-</p>
+## Contribuições
+
+<div align="center">
+
+  <img width="100%" src="https://raw.githubusercontent.com/leandrodosreis/leandrodosreis/output/github-contribution-grid-snake.svg" alt="Animação das contribuições">
+
+</div>
+
+---
+
+<div align="center">
+
+  **Obrigado pela visita!**
+
+  <img src="https://komarev.com/ghpvc/?username=leandrodosreis&style=for-the-badge&color=8A2BE2" alt="Visualizações do perfil">
+
+</div>
